@@ -13,6 +13,6 @@ Most of my work is commercial and private, so what is public here is mainly fixe
 
 A feature was failing with a permission error on recent iOS versions even though every visible permission looked right. I traced it to a sandbox rule that the app's access token did not cover, fixed the grant, and wrote up the cause.
 
-**[lara-f2 #238](https://github.com/Ping-2o/lara-f2/pull/238)** (open)
+**[lara-f2 #238](https://github.com/Ping-2o/lara-f2/pull/238)**
 
 Got a core feature working on a new device where it had never run. It turned out to be five separate faults stacked on top of each other, found one at a time from crash logs. The same pull request adds home screen page animations that follow the scroll position, an approach since credited by [Cyanide](https://github.com/kolbicz/Cyanide-terminus/blob/ca12b95db111858c7dea52c29d280b87c8a2276a/README.md?plain=1#L447).
